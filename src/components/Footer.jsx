@@ -32,7 +32,7 @@ function Footer() {
 
 
   return (
-    <footer className="bg-gradient-to-b from-sky-500 to-sky-650 text-white pt-10 pb-8">
+    <footer className="bg-gradient-to-b from-blue-500 to-green-650 text-white pt-10 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-8 md:grid-cols-2 lg:grid-cols-4 relative">
         {/* Decorative Elements */}
         <div className="absolute top-0 left-0 right-0 h-12 bg-gradient-to-r from-green-40/20 to-transparent"></div>

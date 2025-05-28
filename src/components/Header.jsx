@@ -58,7 +58,7 @@ function Header() {
       </div>
 
       {/* Navbar */}
-      <nav className="flex justify-between items-center px-6 py-4 bg-amber-100">
+      <nav className="flex bg-white justify-between items-center px-6 py-4 bg-amber-100">
         <h1 className="text-xl md:text-2xl font-bold flex items-center text-black">
           <img src="/ggg1.png" alt="Logo" className="w-12 h-12 md:w-14 md:h-14 mr-2 rounded-full" />
           GO GREEN GNOMES

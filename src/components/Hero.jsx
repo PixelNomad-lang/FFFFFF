@@ -16,7 +16,7 @@ function Hero() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const navigate = useNavigate(); 
   const [displayText, setDisplayText] = useState("");
-  const fullText = "Cleaning Service for Your Home";
+  const fullText = "Services  Provider for Reidential Properties";
   const words = fullText.split(" ");
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
@@ -31,7 +31,7 @@ function Hero() {
 
     const timer = setInterval(() => {
       if (!isDeleting) {
-        // शब्दों को जोड़ना
+        // शब्दों को जोड़ना//Professional Services  Provider for Reidential Properties
         if (currentWordIndex < words.length) {
           setDisplayText(prev => prev + (prev ? " " : "") + words[currentWordIndex]);
           setCurrentWordIndex(prev => prev + 1);
@@ -60,7 +60,7 @@ function Hero() {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentImageIndex((prevIndex) => (prevIndex + 1) % images.length);
-    }, 4000);
+    }, 1000);
 
     return () => clearInterval(interval);
   }, []);
@@ -108,7 +108,7 @@ function Hero() {
         <div className="w-full flex flex-col md:flex-row items-center relative">
           {/* Left Side - Text */}
           <div className="w-full  md:w-2/4 p-10 text-center md:text-left absolute left-5 md:left-10 top-1/4 z-10 text-gray-100 md:text-black">
-            <h4 className="text-green-800 uppercase text-sm underline font-bold">We Are GO GREEN GNOMES</h4>
+            <h4 className="text-green-800 uppercase text-sm  font-bold">We Are GGGNOMES</h4>
             <h1 className="text-4xl md:text-5xl font-bold mt-2 leading-tight font-bold flex items-center text-black">
               Professional  <br />  {displayText || "\u00A0"} 
             </h1>
